@@ -3,7 +3,7 @@
 
 <!-- Typing -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&duration=4000&pause=1000&color=08FF16&center=true&vCenter=true&width=600&lines=AI+Engineer+%40FawryPlus;CS+%26+AI+Graduate+from+Cairo+University👨‍🎓" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&duration=4000&pause=1000&color=08FF16&center=true&vCenter=true&width=600&lines=AI+Engineer;CS+%26+AI+Graduate+from+Cairo+University👨‍🎓" alt="Typing SVG" />
 </div>
 
 <!-- Ranks -->
