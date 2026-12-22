@@ -24,9 +24,13 @@
 <!-- About Me -->
 ## About Me:
 
-- 🎓 I `graduated` from the Faculty of Computers & AI at Cairo University.
-- 👨‍💻 I love `problem solving`.
-- 🔭 I'm currently learning `Deep Learning`.
+I'm an AI Engineer and Computer Science & AI graduate from Cairo University, passionate about building intelligent and practical AI solutions.
+
+
+- `Graduate` of Faculty of Computers & Artificial Intelligence, Cairo University.
+- Interested in `Machine Learning`, `Deep Learning`, and `Generative AI`.
+- Passionate about `problem solving` and `software engineering`.
+- Open to collaborating on interesting AI projects.
   <br>
 
 <!-- Contact Me -->
